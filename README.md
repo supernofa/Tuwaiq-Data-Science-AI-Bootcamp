@@ -78,6 +78,30 @@ Collaborated on a regression project using Support Vector Regression to predict 
 
 [View Project on GitHub](https://github.com/nnnoufff/Predicting-Medical-Insurance-Expenses)
 
+### Mizan | Credit Intelligence Platform
+
+Units 4 & 5 – Machine Learning | Collaborative Final Project
+
+Built a credit decision-support platform that estimates the probability of default on consumer loans and explains the factors behind each score.
+
+My Contribution: Developed the FastAPI service that exposes the trained models through a scoring endpoint.
+
+**Tools:** Python, FastAPI, LightGBM, XGBoost, CatBoost
+
+[View Project on GitHub](https://github.com/supernofa/Mizan-credit-intelligence)
+
+### IoMT Anomaly Detection with Autoencoders
+
+Deep Learning | Collaborative Project
+
+Compared unsupervised models for flagging anomalous traffic from Internet of Medical Things (IoMT) devices, using only benign network traffic for training.
+
+My Contribution: Built the PCA baseline and evaluated Isolation Forest on autoencoder features. Compared both approaches with scoring based on autoencoder reconstruction error.
+
+**Tools:** Python, Keras, Scikit-learn, NumPy, Jupyter Notebook
+
+[View Project on GitHub](https://github.com/supernofa/iomt-anomaly-detection)
+
 ## Individual Projects
 
 ### Student Performance EDA & Dashboard
