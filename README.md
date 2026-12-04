@@ -114,6 +114,16 @@ Collaborated on fine-tuning a pretrained YOLOv8n model with a Roboflow dataset t
 
 [View Project on GitHub](https://github.com/supernofa/bag-detection-yolov8)
 
+### Hobal (هوبال) | Camel Detection and Road Hazard Mapping
+
+Computer Vision | Collaborative Project
+
+Built a prototype that uses YOLO to detect camels in uploaded dashcam footage. The dashboard overlays bounding boxes on sampled video frames and displays provisional reports on a map using the location supplied by the reporter.
+
+**Tools:** Python, FastAPI, OpenCV, Ultralytics YOLO, Google Maps JavaScript API
+
+[View Project on GitHub](https://github.com/supernofa/Hobal)
+
 ## Individual Projects
 
 ### Student Performance EDA & Dashboard
