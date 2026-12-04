@@ -28,6 +28,9 @@ Python | Jupyter Notebook | NumPy | Pandas | Matplotlib | Seaborn | Scikit-learn
 | 03 | Exploratory Data Analysis |
 | 04 | Supervised Machine Learning |
 | 05 | Unsupervised Machine Learning & Ensemble Techniques |
+| 06 | Deep Learning |
+| 07 | Computer Vision |
+| 08 | NLP and LLMs |
 
 Each unit folder contains practical notebooks and exercises.
 Individual and collaborative projects are linked below.
