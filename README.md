@@ -2,7 +2,7 @@
 
 Welcome to my Data Science & Artificial Intelligence Bootcamp repository!
 
-This repository documents my learning journey at Tuwaiq Academy, including hands-on exercises, assignments, and projects covering Python, statistics, exploratory data analysis, and machine learning.
+This repository documents my learning journey at Tuwaiq Academy, including hands-on exercises, assignments, and projects covering Python, statistics, exploratory data analysis, machine learning, deep learning, computer vision, and NLP.
 
 ## Topics Covered
 - Python Programming & Object-Oriented Programming
@@ -15,6 +15,9 @@ This repository documents my learning journey at Tuwaiq Academy, including hands
 - Dimensionality Reduction: PCA & t-SNE
 - Model Evaluation, Cross-Validation & Hyperparameter Tuning
 - Machine Learning Pipelines & Ensemble Methods
+- Deep Learning
+- Computer Vision
+- Natural Language Processing (NLP) & Large Language Models (LLMs)
 
 ## Tools & Technologies
 Python | Jupyter Notebook | NumPy | Pandas | Matplotlib | Seaborn | Scikit-learn | Streamlit | Plotly
