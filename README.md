@@ -102,6 +102,18 @@ My Contribution: Built the PCA baseline and evaluated Isolation Forest on autoen
 
 [View Project on GitHub](https://github.com/supernofa/iomt-anomaly-detection)
 
+### Bag Detection with YOLOv8
+
+Unit 7 – Computer Vision | Collaborative Project
+
+Collaborated on fine-tuning a pretrained YOLOv8n model with a Roboflow dataset to detect backpacks, laptop bags, and tote bags in images.
+
+**Tools:** Python, Ultralytics YOLOv8, Roboflow, Jupyter Notebook
+
+**Test Results:** Precision 0.950, recall 0.922, mAP@50 0.995, and mAP@50–95 0.551 on five test images.
+
+[View Project on GitHub](https://github.com/supernofa/bag-detection-yolov8)
+
 ## Individual Projects
 
 ### Student Performance EDA & Dashboard
